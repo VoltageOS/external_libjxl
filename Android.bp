@@ -23,7 +23,6 @@ cc_library {
     ],
     sanitize: {
         all_undefined: true,
-        integer_overflow: true,
     },
     lto: {
         never: true,
